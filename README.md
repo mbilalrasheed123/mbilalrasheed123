@@ -24,9 +24,9 @@ I design and develop responsive, SEO-friendly websites and web applications for 
 | --- | --- | --- |
 | **[InCode](https://github.com/mbilalrasheed123/incode-showcase)** | AI cloud workspace and coding-agent platform with a browser code editor, file management, AI chat, plans and an admin dashboard | React, TypeScript, Node.js |
 | **[DesiHomes](https://github.com/mbilalrasheed123/desihomes-showcase)** | Full-stack real estate platform for Pakistan — property search in Marla/Kanal, agent and admin dashboards, WhatsApp leads and a mortgage calculator | Node.js, Express, Firebase, Cloudinary |
-| **[Full Page Shot](https://github.com/mbilalrasheed123/Full-Page-Shot-Chrome-Extension-)** | Free Chrome extension for full-page scrolling screenshots, area capture and built-in image editing — no paywalls or watermarks | JavaScript, Manifest V3, Canvas |
-| **[BolTranslate](https://github.com/mbilalrasheed123/boltranslate)** | AI voice translation app — speak in one language, hear and read it in another | React, TypeScript, Supabase |
-| **[IMFit Gym Management](https://github.com/mbilalrasheed123/imfit-gym-management)** | Full-stack gym management system for members, trainers, plans and payments | React, TypeScript, Supabase |
+| **[Full Page Shot](https://github.com/mbilalrasheed123/full-page-shot-showcase)** | Free Chrome extension for full-page scrolling screenshots, area capture and built-in image editing — no paywalls or watermarks | JavaScript, Manifest V3, Canvas |
+| **[BolTranslate](https://github.com/muhammadbilalrasheed/boltranslate-showcase)** | AI voice translation app — speak in one language, hear and read it in another | React, TypeScript, Supabase |
+| **[IMFit Gym Management](https://github.com/muhammadbilalrasheed/imfit-showcase)** | Full-stack gym management system for members, trainers, plans and payments | React, TypeScript, Supabase |
 
 More work: [Portfolio Showcase](https://github.com/mbilalrasheed123/portfolio-showcase) · [Invoice Generator Showcase](https://github.com/mbilalrasheed123/invoice-generator-showcase)
 
